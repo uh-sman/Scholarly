@@ -1,0 +1,23 @@
+[project]
+name = "ai-tutor"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "fastapi[standard]>=0.128.8",
+    "httpx>=0.28.1",
+    "pgvector>=0.4.2",
+    "psycopg-pool>=3.2.8",
+    "psycopg[binary]>=3.2.13",
+    "pydantic-settings>=2.11.0",
+    "pypdf>=6.21.4",
+    "python-multipart>=0.0.20",
+]
+
+[project.scripts]
+ai-tutor = "ai_tutor:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
