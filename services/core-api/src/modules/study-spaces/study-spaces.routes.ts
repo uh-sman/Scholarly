@@ -67,21 +67,6 @@ const registerSourceJsonSchema = {
   },
 };
 
-const uploadSourceJsonSchema = {
-  type: "object",
-  required: ["file"],
-  properties: {
-    file: { type: "string", format: "binary" },
-    topicId: { type: "string", format: "uuid" },
-    title: { type: "string", minLength: 1, maxLength: 255 },
-    sourceType: {
-      type: "string",
-      enum: [...ALLOWED_SOURCE_TYPES],
-    },
-    exam: { type: "string", maxLength: 120 },
-    year: { type: "integer" },
-  },
-};
 
 const createSpaceSchema = z.object({
   title: z.string().trim().min(2).max(120),

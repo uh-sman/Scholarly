@@ -22,7 +22,7 @@ class Settings(BaseSettings):
     # Google AI (production)
     google_api_key: str | None = None
     google_embed_model: str = "gemini-embedding-001"
-    google_chat_model: str = "gemini-2.5-flash"
+    google_chat_model: str = "gemini-4-hydrogen"
 
 
 settings = Settings()

@@ -5,5 +5,8 @@
     "pgvector",
     "redisdata",
     "Supabase"
-  ]
+  ],
+  "python.defaultInterpreterPath": "${workspaceFolder}/services/ai-tutor/.venv/bin/python",
+  "python-envs.defaultEnvManager": "ms-python.python:system",
+  "python.analysis.extraPaths": ["${workspaceFolder}/services/ai-tutor"]
 }
